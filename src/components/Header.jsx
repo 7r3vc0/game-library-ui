@@ -1,7 +1,8 @@
+// Header.jsx
 export default function Header() {
-    return (
-        <header>
-            <h1>Game Library Inventory</h1>
-        </header>
-    );
+  return (
+    <header className="app-header">
+      <h1 className="app-title">Retro Arcade Library</h1>
+    </header>
+  );
 }

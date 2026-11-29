@@ -1,19 +1,20 @@
-export default function SearchBar({
-    searchTerm,
-    onSearchTermChange,
-    onSearchSubmit
-}) {
-    return (
-        <form onSubmit={onSearchSubmit}>
-            <label htmlFor="Search">Search by title:</label>
-            <input
-                id="search"
-                type="text"
-                value={searchTerm}
-                onChange={(event)=> onSearchTermChange(event.target.value)}
-                placeholder="e.g. Halo 3, Bloodborne..."
-            />
-            <button type="submit">Search</button>
-        </form>
-    )
+// SearchBar.jsx
+export default function SearchBar({ searchTerm, onSearchTermChange, onSearchSubmit }) {
+  return (
+    <form className="search-bar" onSubmit={onSearchSubmit}>
+      <label className="search-label">
+        Search games
+        <input
+          className="search-input"
+          type="text"
+          value={searchTerm}
+          onChange={(e) => onSearchTermChange(e.target.value)}
+          placeholder="Type a title, e.g. Halo, Mario..."
+        />
+      </label>
+      <button className="search-button" type="submit">
+        Search
+      </button>
+    </form>
+  );
 }
